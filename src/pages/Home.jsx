@@ -34,6 +34,7 @@ import {
   MapPin,
 } from "lucide-react";
 
+import ChristmasStars from "../components/ChristmasStars.jsx";
 import "./Home.css";
 
 
@@ -1191,6 +1192,9 @@ export default function Home() {
     <main
       className="cf-home"
     >
+
+      {/* Falling Christmas stars (only shown 1st December to 6th January) */}
+      <ChristmasStars />
 
       {/* =====================================================
           01 — HERO

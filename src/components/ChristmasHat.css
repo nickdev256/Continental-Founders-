@@ -1,0 +1,26 @@
+/* Father Christmas hat on the navbar logo (ChristmasHat.jsx).
+   A separate layer over the logo; the logo image itself is unchanged.
+   Sized and placed as a share of the logo, so it stays on the globe
+   whatever size the logo is (computer, scrolled, phone). */
+.navbar__brand { position: relative; }
+
+.xmas-hat {
+  position: absolute;
+  left: 33%;
+  top: -22%;
+  width: 40%;
+  pointer-events: none;
+  transform: rotate(8deg);
+  filter: drop-shadow(0 2px 2px rgb(0 0 0 / 0.18));
+}
+
+.xmas-hat svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  /* Longer from side to side (not taller), so the white band spans the
+     whole globe; stretched from the band's centre */
+  transform: scaleX(1.22);
+  transform-origin: 44% 50%;
+}

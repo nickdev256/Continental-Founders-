@@ -14,6 +14,7 @@ import {
   useNavigate,
 } from "react-router-dom";
 import { navigation } from "../../data/navigation";
+import ChristmasHat from "../ChristmasHat.jsx";
 import "./Navbar.css";
 
 const ADMIN_LOGIN_PATH = "/admin/login";
@@ -340,6 +341,9 @@ export default function Navbar() {
                 alt="Continental Founders"
                 className="navbar__logo"
               />
+
+              {/* Father Christmas hat on the logo (Christmas season only) */}
+              <ChristmasHat />
             </Link>
 
             <nav

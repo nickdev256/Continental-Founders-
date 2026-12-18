@@ -15,6 +15,7 @@ import {
 } from "react-router-dom";
 import { navigation } from "../../data/navigation";
 import ChristmasHat from "../ChristmasHat.jsx";
+import ChristmasLights from "../ChristmasLights.jsx";
 import "./Navbar.css";
 
 const ADMIN_LOGIN_PATH = "/admin/login";
@@ -556,6 +557,9 @@ export default function Navbar() {
             <span ref={progressRef} />
           </div>
         </div>
+
+        {/* Christmas lights hanging under the navbar (Christmas season only) */}
+        {!mobileOpen && !desktopMenuOpen && <ChristmasLights />}
       </header>
 
       {/* Dims the page behind an open desktop menu */}
